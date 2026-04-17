@@ -8,9 +8,13 @@ https://bludesign.in/innovative-corporate-interior-design-ideas-for-2026/
 Topics Covered
 
 Flexible and Multi-Functional Layouts
+
 Biophilic Design in Corporate Interiors
+
 Smart Technology & AI Integration
+
 Minimalist and Modern Interior Approach
+
 Lighting and Sensory Design in Offices
 
 This article explains the latest trends in corporate interior design and modern office planning.
